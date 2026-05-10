@@ -26,7 +26,7 @@ Please be respectful and constructive. This project is for personal learning and
    ```
 3. Add the upstream remote (optional, for syncing):
    ```bash
-   git remote add upstream https://github.com/ORIGINAL_OWNER/s-ui-frontend.git
+   git remote add upstream https://github.com/ClashConnectRules/s-ui-frontend.git
    ```
 
 ## Development Setup
